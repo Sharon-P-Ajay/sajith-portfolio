@@ -1,0 +1,67 @@
+import {
+  FaLinkedin,
+  FaWhatsapp,
+  FaInstagram,
+} from "react-icons/fa";
+
+function Footer() {
+  const links = [
+    { href: "https://www.linkedin.com/in/sajith-k-190621247?utm_source=share_via&utm_content=profile&utm_medium=member_android", icon: FaLinkedin },
+    {
+      href: "https://wa.me/917994272497?text=Hi,%20I'm%20from%20your%20portfolio",
+      icon: FaWhatsapp,
+    },
+    {
+      href: "https://www.instagram.com/sajith_k._?igsh=NnBsamliNnFnbWo2",
+      icon: FaInstagram,
+    },
+  ];
+  return (
+    <>
+      <footer className="bg-gray-900 text-gray-300 py-6 ">
+        <div className="max-w-6xl mx-auto px-4 text-center mt-5">
+          {/* Contact */}
+          <p className="text-lg font-medium">
+            <a href="mailto:sajithk2025@gmail.com" className="hover:text-white">
+              sajithk2025@gmail.com
+            </a>
+          </p>
+
+          <div className="flex justify-center space-x-6 my-10">
+            {links.map((link, i) => (
+              <a
+                key={i}
+                href={link.href}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="hover:text-white"
+              >
+                {<link.icon className="w-8 h-8 md:w-14 md:h-14" />}
+              </a>
+            ))}
+          </div>
+
+          <div className="flex justify-center space-x-6 mb-10 text-sm">
+            <a href="/" className="hover:text-white">
+              Home
+            </a>
+            <a href="about" className="hover:text-white">
+              About
+            </a>
+
+            <a href="contact" className="hover:text-white">
+              Contact
+            </a>
+          </div>
+
+          <p className="text-sm font-sans text-gray-500">
+            &#169; {new Date().getFullYear()} Sajith K. All rights
+            reserved.
+          </p>
+        </div>
+      </footer>
+    </>
+  );
+}
+
+export default Footer;
