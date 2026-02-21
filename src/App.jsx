@@ -2,7 +2,6 @@ import "./App.css";
 import { Route, Routes, Navigate } from "react-router-dom";
 import Home from "./pages/Home";
 import Projects from "./pages/Projects";
-import About from "./pages/About";
 import Contact from "./pages/Contact";
 import Navbar from "./components/Navbar";
 import ScrollToTop from "./components/ScrollToTop";
@@ -60,7 +59,6 @@ function App() {
         <ScrollToTop />
         <Routes>
           <Route path="/" element={<Home />} />
-          <Route path="/About" element={<About />} />
           <Route path="/projects" element={<Projects />}>
             <Route index element={<Navigate to="design" replace />} />
 
@@ -70,6 +68,7 @@ function App() {
             <Route path="art" element={<Artfolio />} />
           </Route>
           <Route path="/Contact" element={<Contact />} />
+          <Route path="*" element={<Navigate to="/" replace />} />
         </Routes>
         <Footer />
       </div>

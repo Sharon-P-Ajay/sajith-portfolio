@@ -126,20 +126,7 @@ export default function Home() {
 
           {/* Row 3 - Link */}
 
-          <motion.div
-            className="z-1 text-right"
-            initial={{ opacity: 0, y: 100 }}
-            whileInView={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.8, ease: "easeOut" }}
-            viewport={{ once: true }}
-          >
-            <a
-              href="about"
-              className="inline-block text-xl md:text-2xl mt-10 md:mt-20 tracking-wider font-semibold hover:underline btn-clr"
-            >
-              MORE ABOUT ME →
-            </a>
-          </motion.div>
+
         </div>
         <motion.div
           onViewportEnter={() => setStart(true)}
