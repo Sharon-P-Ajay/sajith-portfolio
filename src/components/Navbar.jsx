@@ -15,7 +15,6 @@ export default function Navbar(props) {
   // Map route to page title
   const pageTitles = [
     { "/": "HOME" },
-    { "/about": "ABOUT" },
     { "/contact": "CONTACT" },
   ];
 
@@ -36,9 +35,6 @@ export default function Navbar(props) {
         <div className="hidden md:flex space-x-8 text-xl">
           <NavLink to="/" onClick={handleHome}>
             HOME
-          </NavLink>
-          <NavLink to="/about" onClick={handleHome}>
-            ABOUT
           </NavLink>
 
           <NavLink to="/contact" onClick={handleHome}>
